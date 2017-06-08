@@ -19,5 +19,5 @@ By using GitHub’s '@mention system' in your pull request message, you can ask 
 **git add <filename>** = add a file to the staging environment.
 **git commit -m "Your message about the commit"**
 **git checkout -b <my branch name>** --> This command will automatically create a new branch and then 'check you out' on it, meaning git will move you to that branch, off of the master branch.
-**git branch** --> information of branches in project. The branch name with the asterisk next to it indicates which branch you're pointed to at that given time. 
+**git branch** --> information of branches in project. The branch name with the asterisk next to it indicates which branch you're pointed to at that given time.
 
