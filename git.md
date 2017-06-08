@@ -14,6 +14,7 @@ By using GitHub’s '@mention system' in your pull request message, you can ask 
 
 
 ## RUN.
+[git docs](https://git-scm.com/docs/)
 **git init** --> to initialize a git repository in the root of the folder.
 
 **git status** --> see which files git knows exist.
@@ -24,5 +25,14 @@ By using GitHub’s '@mention system' in your pull request message, you can ask 
 
 **git checkout -b \<my branch name\>** --> This command will automatically create a new branch and then 'check you out' on it, meaning git will move you to that branch, off of the master branch.
 
+**git checkout master** --> switch branches back to the master branch.
+
 **git branch** --> information of branches in project. The branch name with the asterisk next to it indicates which branch you're pointed to at that given time.
+
+**git push origin yourbranchname** --> push the commit in your branch.
+"_origin_" is essentially shorthand for the remote repository's URL. So, to push your changes to the remote repository, you could've used either the command: git push git@github.com:git/git.git yourbranchname or git push origin yourbranchname
+
+@git > commits --> you can see the HASH CODE of the commit (unique id of the commit).It's useful for referring to specific commits and when undoing changes (use the **git revert <hash code number>** command to backtrack).
+
+**git pull origin master** --> get the most recent changes that you or others have merged on GitHub on master branch.
 
