@@ -36,3 +36,4 @@ By using GitHub’s '@mention system' in your pull request message, you can ask 
 
 **git pull origin master** --> get the most recent changes that you or others have merged on GitHub on master branch.
 
+**git clone <repo url>** --> will download the master branch of the remote central repository in the location where you have executed the git clone.
