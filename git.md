@@ -12,6 +12,7 @@ By using GitHub’s '@mention system' in your pull request message, you can ask 
 5. comments
 6. MERGE PULL REQUEST > CONFIRM MERGE > DELETE BRANCH.
 
+![local repositorty](http://rogerdudler.github.io/git-guide/img/trees.png)
 
 ## RUN.
 [git docs](https://git-scm.com/docs/)
