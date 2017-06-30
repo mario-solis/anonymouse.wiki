@@ -30,7 +30,10 @@ Local Repository:
 
 **git checkout master** --> switch branches back to the master branch.
 
+**git checkout -f** --> it will discard any local changes which are not committed in ALL branches and master.
+
 **git branch** --> information of branches in project. The branch name with the asterisk next to it indicates which branch you're pointed to at that given time.
+
 **git branch -d the_local_branch** --> delete local branch.
 
 **git push origin yourbranchname** --> push the commit in your branch.
