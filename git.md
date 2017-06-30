@@ -31,6 +31,7 @@ Local Repository:
 **git checkout master** --> switch branches back to the master branch.
 
 **git branch** --> information of branches in project. The branch name with the asterisk next to it indicates which branch you're pointed to at that given time.
+**git branch -d the_local_branch** --> delete local branch.
 
 **git push origin yourbranchname** --> push the commit in your branch.
 "_origin_" is essentially shorthand for the remote repository's URL. So, to push your changes to the remote repository, you could've used either the command: git push git@github.com:git/git.git yourbranchname or git push origin yourbranchname
