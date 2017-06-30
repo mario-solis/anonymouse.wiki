@@ -35,7 +35,8 @@ Local Repository:
 **git push origin yourbranchname** --> push the commit in your branch.
 "_origin_" is essentially shorthand for the remote repository's URL. So, to push your changes to the remote repository, you could've used either the command: git push git@github.com:git/git.git yourbranchname or git push origin yourbranchname
 
-@git > commits --> you can see the HASH CODE of the commit (unique id of the commit).It's useful for referring to specific commits and when undoing changes (use the **git revert <hash code number>** command to backtrack).
+@git > commits --> you can see the HASH CODE of the commit (unique id of the commit).It's useful for referring to specific commits and when undoing changes (use the **git revert <hash code number>** command to backtrack). See commit hashcode:
+git log --pretty=format:'%h' -n 1
 
 **git pull origin master** --> get the most recent changes that you or others have merged on GitHub on master branch.
 
