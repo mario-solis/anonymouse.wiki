@@ -18,6 +18,7 @@ Local Repository:
 
 ## RUN.
 [git docs](https://git-scm.com/docs/)
+
 **git init** --> to initialize a git repository in the root of the folder.
 
 **git status** --> see which files git knows exist.
